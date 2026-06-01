@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fbf4e8;
+  --ivory: #fffaf2;
+  --teal: #083f3d;
+  --deep-blue: #102d5c;
+  --peach: #e8a887;
+  --gold: #b88a44;
+  --earth: #7a4e32;
+  --ink: #1f1a17;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(232, 168, 135, 0.22), transparent 34%),
+    radial-gradient(circle at 85% 10%, rgba(184, 138, 68, 0.18), transparent 30%),
+    linear-gradient(180deg, var(--cream), var(--ivory));
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background-image:
+    linear-gradient(rgba(8, 63, 61, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(8, 63, 61, 0.05) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.luxury-card {
+  background: rgba(255, 250, 242, 0.78);
+  border: 1px solid rgba(184, 138, 68, 0.24);
+  box-shadow: 0 24px 80px rgba(31, 26, 23, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
